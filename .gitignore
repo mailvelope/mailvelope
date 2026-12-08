@@ -103,6 +103,8 @@ $RECYCLE.BIN/
 .claude/
 .mcp.json
 CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
 
 # ─────────────────────────────────────────────────────
 # Logs & Temporary Files
